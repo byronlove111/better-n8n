@@ -105,9 +105,18 @@ Every automation lives in its own folder under `src/scripts/`, always with a `ma
 
 See `AGENTS.md` for the full conventions.
 
-### AI-assisted development (Cursor)
+### AI-assisted development
 
-The repo ships with a Cursor agent skill at `.cursor/skills/add-script/SKILL.md`. When you open the project in [Cursor](https://cursor.com), just ask the AI to **add a new script** or **add a new integration** — it will follow the project conventions automatically.
+The repo ships with agent context files for all major AI coding tools. Just ask your AI to **add a new script** or **add a new integration** — it will follow the project conventions automatically.
+
+| Tool | File read automatically |
+|---|---|
+| [Claude Code](https://claude.ai/code) | `CLAUDE.md` |
+| [Cursor](https://cursor.com) | `.cursor/skills/add-script/SKILL.md` |
+| [GitHub Copilot](https://github.com/features/copilot) | `.github/copilot-instructions.md` |
+| [Aider](https://aider.chat), Codex, others | `AGENTS.md` |
+
+All four files contain the same project conventions.
 
 ---
 
